@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local overrides
+CLAUDE.local.md
+.claude/projects/
+.claude/settings.local.json
+
+# Generated
+*.pyc
+__pycache__/
